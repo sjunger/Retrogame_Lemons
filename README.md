@@ -4,6 +4,8 @@ Ein Puzzle-Spiel für Amiga und Atari ST: Führe marschierende Zitronen in den L
 Eine Hommage an die Rettungs-Puzzles der frühen Neunziger mit eigenen Figuren, Fähigkeiten, Leveln, Grafiken und Musik.
 Deutsch und Englisch, umschaltbar im Titelbild mit L.
 
+> Fun-Spiel ohne großen Anspruch und als Tech-Demo gedacht.
+
 | Datei | Inhalt |
 |---|---|
 | `dist/lemons.adf` | Amiga-Diskette, startet selbst |
