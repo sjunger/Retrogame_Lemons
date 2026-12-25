@@ -26,3 +26,9 @@ Deutsch und Englisch, umschaltbar im Titelbild mit L.
 - `src/main.c`, `logic.c`, `terrain.c`, `gfx.c`, `sound.c`: gemeinsames Spiel für beide Rechner
 - `src/levels.c`: Level, Texte und Farben. `src/solutions.c`: Musterlösungen für die Tests
 - `src/amiga.c`, `src/atari.c`: Bild, Eingabe und Ton je Rechner (Schnittstelle in `plat.h`)
+
+## Lizenz
+
+Copyright (C) 2026 Stefan Junger
+
+Lemons steht unter der GNU General Public License, Version 3 (GPL-3.0). Der vollständige Text steht in [LICENSE](LICENSE). Das Programm kommt ohne jede Gewährleistung.
