@@ -2,6 +2,12 @@
 
 [Deutsch](#deutsch) · [English](#english)
 
+<p align="center">
+  <img src="docs/screenshots/titel.png" width="48%" alt="Titelbild / Title screen">
+  <img src="docs/screenshots/level07.png" width="48%" alt="Level 7: Ranke trifft Schale / Vine meets peel">
+</p>
+<p align="center"><em>Titelbild und Level 7 auf dem Amiga · Title screen and level 7 on the Amiga</em></p>
+
 ## Deutsch
 
 Ein Puzzle-Spiel für Amiga und Atari ST: Führe marschierende Zitronen in den Limonadenkrug.
