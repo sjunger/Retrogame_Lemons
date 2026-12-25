@@ -10,10 +10,11 @@ HDR = $(wildcard src/*.h)
 FLAGS = -O2 -std=gnu99 -Wall -Wextra -m68000 -fomit-frame-pointer $(DEFS)
 
 all: $(D)/lemons.adf $(D)/lemons.st
-$(D)/lemons.adf: $(SRC) src/amiga.c $(HDR) Makefile
+$(D)/lemons.adf: $(SRC) src/amiga.c $(HDR) Makefile tools/icon.py
 	mkdir -p $(O) $(D)
 	printf 'Lemons\n' > $(O)/startup-sequence
-	$(IM) $(AMIGA_IMG) sh -c 'm68k-amigaos-gcc -mcrt=nix13 $(FLAGS) -DAMIGA_BUILD -s $(SRC) src/amiga.c -o $(O)/Lemons && rm -f $(O)/l.adf && xdftool $(O)/l.adf create + format Lemons + boot install + write $(O)/Lemons Lemons + makedir s + write $(O)/startup-sequence s/startup-sequence'
+	python3 tools/icon.py $(O)/Disk.info $(O)/Lemons.info
+	$(IM) $(AMIGA_IMG) sh -c 'm68k-amigaos-gcc -mcrt=nix13 $(FLAGS) -DAMIGA_BUILD -s $(SRC) src/amiga.c -o $(O)/Lemons && rm -f $(O)/l.adf && xdftool $(O)/l.adf create + format Lemons + boot install + write $(O)/Lemons Lemons + write $(O)/Lemons.info Lemons.info + write $(O)/Disk.info Disk.info + makedir s + write $(O)/startup-sequence s/startup-sequence'
 	mv $(O)/l.adf $@
 $(D)/lemons.st: $(SRC) src/atari.c $(HDR) Makefile tools/mkst.py
 	mkdir -p $(O) $(D)
